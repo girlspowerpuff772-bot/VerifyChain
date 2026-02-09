@@ -1,0 +1,76 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\xampp\\htdocs\\app-cics\\blockchain\\contracts\\DocumentManagement.sol": {
+      "lastModificationDate": 1765260097877,
+      "contentHash": "3d92209751bdc3e9189b79d9df737c4f",
+      "sourceName": "contracts/DocumentManagement.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "DocumentManagement"
+      ]
+    },
+    "C:\\xampp\\htdocs\\app-cics1\\blockchain\\contracts\\DocumentManagement.sol": {
+      "lastModificationDate": 1770349558966,
+      "contentHash": "c170f3708d68d05078c3a4fb1bfbe6c6",
+      "sourceName": "contracts/DocumentManagement.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "DocumentManagement"
+      ]
+    }
+  }
+}
